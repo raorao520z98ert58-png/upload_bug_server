@@ -1,0 +1,22 @@
+{
+  "folders": [
+    "D:\\杂物\\旧学习资料\\可能是垃圾\\孙智涵",
+    "C:\\Users\\yanya\\Desktop\\测试文件夹",
+    "C:\\Users\\yanya\\Desktop\\回收站2号"
+  ],
+  "customCategories": [
+    {
+      "name": "啊啊啊",
+      "method": "keyword",
+      "filters": {
+        "extensions": [],
+        "keywords": [
+          "孙"
+        ]
+      },
+      "whitelist": [
+        "C:\\Users\\yanya\\Desktop\\测试文件夹\\语文作文大会.docx"
+      ]
+    }
+  ]
+}
